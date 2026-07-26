@@ -31,9 +31,8 @@ class PredictionPage extends StatefulWidget {
 }
 
 class _PredictionPageState extends State<PredictionPage> {
-  // TODO: replace with YOUR deployed Render URL once Task 2 is deployed, e.g.
-  // 'https://co2-emissions-api-xxxx.onrender.com'
-  static const String baseUrl = 'https://YOUR-RENDER-APP.onrender.com';
+  // Render API base URL for the deployed Task 2 service
+  static const String baseUrl = 'https://linear-regression-model-7qi9.onrender.com/api';
 
   final _formKey = GlobalKey<FormState>();
   final _engineSizeController = TextEditingController();

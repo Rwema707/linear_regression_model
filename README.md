@@ -17,8 +17,8 @@ fuel type, etc.).
 📺 **[Add your YouTube link here after recording — Task 4]**
 
 ## Live API
-- Base URL: **[Add your Render URL here after deploying — Task 2]**
-- Swagger UI docs: `<base-url>/docs`
+- Base URL:(https://linear-regression-model-7qi9.onrender.com/)
+- Swagger UI docs: `https://linear-regression-model-7qi9.onrender.com/docs`
 
 ## Repository Structure
 ```
