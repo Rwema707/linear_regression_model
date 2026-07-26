@@ -18,7 +18,7 @@ fuel type, etc.).
 
 ## Live API
 - Base URL:(https://linear-regression-model-7qi9.onrender.com/)
-- Swagger UI docs: `https://linear-regression-model-7qi9.onrender.com/docs`
+- Swagger UI docs: `(https://linear-regression-model-7qi9.onrender.com/docs)`
 
 ## Repository Structure
 ```
