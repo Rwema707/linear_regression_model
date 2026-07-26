@@ -25,16 +25,16 @@ fuel type, etc.).
 linear_regression_model/
 ├── summative/
 │   ├── linear_regression/
-│   │   ├── multivariate.ipynb        # EDA, feature engineering, 4 models, best-model export
-│   │   └── CO2_Emissions_Canada.csv  # dataset
+│   │   ├── multivariate.ipynb        
+│   │   └── CO2_Emissions_Canada.csv  
 │   ├── API/
-│   │   ├── prediction.py             # FastAPI app (predict + retrain endpoints)
+│   │   ├── prediction.py             
 │   │   ├── requirements.txt
-│   │   ├── best_model.pkl            # saved best model (Random Forest)
-│   │   ├── scaler.pkl                # saved StandardScaler
-│   │   └── model_metadata.json       # feature order, fuel-type encoding, metrics
+│   │   ├── best_model.pkl            
+│   │   ├── scaler.pkl                
+│   │   └── model_metadata.json       
 │   └── FlutterApp/
-│       ├── lib/main.dart             # single-page prediction UI
+│       ├── lib/main.dart             
 │       └── pubspec.yaml
 ├── pyproject.toml
 └── uv.lock
