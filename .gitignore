@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Flutter
+summative/FlutterApp/.dart_tool/
+summative/FlutterApp/.flutter-plugins
+summative/FlutterApp/.flutter-plugins-dependencies
+summative/FlutterApp/.packages
+summative/FlutterApp/build/
+summative/FlutterApp/android/.gradle/
+summative/FlutterApp/ios/Pods/
+
+# OS
+.DS_Store
+
+# API runtime artifacts (created by /retrain at runtime, not committed)
+summative/API/training_data_running.csv

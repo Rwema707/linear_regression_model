@@ -1,0 +1,33 @@
+{
+  "best_model_name": "Random Forest",
+  "features_in_order": [
+    "Engine Size(L)",
+    "Cylinders",
+    "Fuel Consumption Comb (L/100 km)",
+    "Fuel_Type_Enc"
+  ],
+  "fuel_type_encoding": {
+    "D": 0,
+    "E": 1,
+    "X": 2,
+    "Z": 3
+  },
+  "target": "CO2 Emissions(g/km)",
+  "test_mse": 7.823882525734997,
+  "test_rmse": 2.7971203988629085,
+  "test_r2": 0.9977494195815843,
+  "feature_ranges": {
+    "Engine Size(L)": [
+      0.9,
+      8.4
+    ],
+    "Cylinders": [
+      3,
+      16
+    ],
+    "Fuel Consumption Comb (L/100 km)": [
+      4.1,
+      26.1
+    ]
+  }
+}
